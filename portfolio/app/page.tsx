@@ -2,6 +2,7 @@
 
 import { motion, AnimatePresence } from "framer-motion";
 import { useState, useEffect } from "react";
+import AboutMeAgent from "./components/AboutMeAgent";
 
 const roles = [
   "Financial Analyst",
@@ -582,6 +583,7 @@ export default function Home() {
           © 2026 Vaibhav Magoo. Built with Next.js and Tailwind CSS.
         </footer>
       </section>
+      <AboutMeAgent />
     </main>
   );
 }
